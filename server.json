@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mrmaybacher/drinkhouse-bg",
+  "title": "Drinkhouse.bg",
+  "description": "Bulgarian online whisky, wine & spirits shop: live EUR prices, delivery estimates, 18+ cart links",
+  "websiteUrl": "https://drinkhouse.bg",
+  "repository": {
+    "url": "https://github.com/mrmaybacher/drinkhouse-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://drinkhouse.bg/mcp"
+    }
+  ]
+}

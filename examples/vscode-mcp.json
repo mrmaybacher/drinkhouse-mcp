@@ -1,0 +1,1 @@
+{ "servers": { "drinkhouse": { "type": "http", "url": "https://drinkhouse.bg/mcp" } } }
